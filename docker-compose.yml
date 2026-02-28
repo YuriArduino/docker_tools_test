@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  text-tool:
+    build: .
+    ports:
+      - "8000:8000"
+    container_name: langchain-tool-example
+    restart: unless-stopped
